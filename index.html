@@ -1,0 +1,253 @@
+<div class="ewaste-infographic">
+
+  <svg viewBox="0 0 1000 560" class="ewaste-svg" xmlns="http://www.w3.org/2000/svg">
+
+    <text x="500" y="70" class="headline" text-anchor="middle">
+      Déchets électroniques mondiaux
+    </text>
+
+    <!-- Electronic devices illustration -->
+    <g class="devices" stroke="#ff4fd8" stroke-width="2" fill="none">
+
+      <!-- Monitor -->
+      <rect x="80" y="190" width="160" height="110" rx="6"/>
+      <rect x="140" y="305" width="40" height="12"/>
+      <rect x="125" y="318" width="70" height="10"/>
+
+      <!-- Laptop -->
+      <rect x="100" y="135" width="200" height="90" rx="6"/>
+      <rect x="85" y="230" width="230" height="22" rx="4"/>
+
+      <!-- Phone -->
+      <rect x="310" y="150" width="48" height="95" rx="8"/>
+      <circle cx="334" cy="237" r="3"/>
+
+      <!-- Server -->
+      <rect x="270" y="270" width="110" height="140" rx="6"/>
+      <circle cx="305" cy="295" r="4"/>
+      <circle cx="305" cy="312" r="4"/>
+
+      <!-- Cracks -->
+      <line x1="145" y1="165" x2="170" y2="190"/>
+      <line x1="170" y1="190" x2="158" y2="213"/>
+      <line x1="300" y1="290" x2="325" y2="325"/>
+
+      <!-- Broken bulb -->
+      <line x1="210" y1="350" x2="210" y2="380"/>
+      <circle cx="210" cy="405" r="16"/>
+      <line x1="198" y1="393" x2="222" y2="417"/>
+      <line x1="222" y1="393" x2="198" y2="417"/>
+
+    </g>
+
+    <!-- Stat 1 -->
+    <g class="stat">
+      <text x="460" y="160" class="big-number count" data-target="62">0</text>
+      <text x="525" y="160" class="unit">millions de tonnes</text>
+      <text x="460" y="190" class="description">
+        de déchets électroniques générés dans le monde en 2022.
+      </text>
+    </g>
+
+    <!-- Stat 2 -->
+    <g class="stat">
+      <text x="460" y="245" class="big-number count" data-target="7.8">0</text>
+      <text x="545" y="245" class="unit">kg par habitant.</text>
+    </g>
+
+    <!-- Stat 3 -->
+    <g class="stat">
+      <text x="460" y="300" class="big-number count" data-target="22.3" data-suffix="%">0</text>
+      
+      <text x="460" y="330" class="description">
+        de ces déchets électroniques ont été officiellement collectés et recyclés
+      </text>
+      <text x="460" y="355" class="description">
+        de manière écologiquement rationnelle.
+      </text>
+    </g>
+
+    <!-- Stat 4 -->
+    <g class="stat">
+      <text x="460" y="405" class="description">
+        Depuis 2010, la croissance de la production de déchets électroniques dépasse
+      </text>
+      <text x="460" y="430" class="description">
+        la collecte et le recyclage formels d’un facteur proche de
+      </text>
+      <text x="460" y="470" class="big-highlight count" data-target="5">0</text>
+    </g>
+
+    <text x="460" y="510" class="source">
+      Source:
+      <a href="https://ewastemonitor.info/the-global-e-waste-monitor-2024/" target="_blank">
+        The Global E-waste Monitor 2024
+      </a>
+    </text>
+
+    <a href="https://globaldev.blog/author/dharani-thangavelu/" target="_blank" class="byline-html">
+      <text
+        x="20"
+        y="500"
+        text-anchor="start"
+        class="byline"
+      >
+        Dharani Thangavelu
+      </text>
+    </a>
+
+  </svg>
+
+  <!-- Gd -->
+  <div class="gd-wrap">
+    <div class="gd-circle">Gd</div>
+  </div>
+
+</div>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500&display=swap" rel="stylesheet">
+
+<style>
+.ewaste-infographic {
+  background: #F8F4EE;
+  padding: 40px 20px 60px;
+  font-family: "Plus Jakarta Sans", sans-serif;
+}
+
+.ewaste-svg {
+  width: 100%;
+  max-width: 1100px;
+  display: block;
+  margin: 0 auto;
+}
+
+/* Typography */
+.big-number {
+  font-size: 48px;
+  fill: #06d6a0;
+}
+
+.big-highlight {
+  font-size: 34px;
+  fill: #06d6a0;
+}
+
+.unit {
+  font-size: 18px;
+  fill: #000;
+}
+
+.description {
+  font-size: 16px;
+  fill: #000;
+}
+
+.source {
+  font-size: 13px;
+  fill: #000;
+  opacity: 0.65;
+}
+
+/* Interactivity */
+.stat {
+  transition: transform 0.25s ease;
+}
+
+.stat:hover {
+  transform: translateX(6px);
+}
+
+.stat:hover .big-number,
+.stat:hover .big-highlight {
+  fill: #049f78;
+}
+
+.devices {
+  transition: transform 0.4s ease;
+}
+
+.ewaste-svg:hover .devices {
+  transform: translateY(-6px);
+}
+
+/* Headline byline */
+.headline {
+  font-size: 32px;
+  fill: #000;
+  font-weight: 600;
+}
+
+.byline {
+  font-size: 14px;
+  fill: #000;
+  opacity: 0.75;
+  cursor: pointer;
+}
+
+.byline:hover {
+  opacity: 1;
+  text-decoration: underline;
+}
+
+/* Gd circle */
+.gd-wrap {
+  display: flex;
+  justify-content: center;
+  margin-top: 40px;
+}
+
+.gd-circle {
+  width: 60px;
+  height: 60px;
+  background: #ffffff;
+  color: #000;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 800;
+}
+</style>
+
+<script>
+(function () {
+  const counters = document.querySelectorAll(".count");
+  let animated = false;
+
+  function animateCounts() {
+    if (animated) return;
+    animated = true;
+
+    counters.forEach(el => {
+      const target = parseFloat(el.dataset.target);
+      let current = 0;
+      const steps = 40;
+      const step = target / steps;
+
+      const interval = setInterval(() => {
+        current += step;
+        if (current >= target) {
+          el.textContent = target + (el.dataset.suffix || "");
+          clearInterval(interval);
+        } else {
+          const suffix = el.dataset.suffix || "";
+          el.textContent =
+            (target < 1 ? current.toFixed(4) :
+             target % 1 === 0 ? Math.floor(current) :
+             current.toFixed(1)) + suffix;
+        }
+      }, 30);
+    });
+  }
+
+  const observer = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) animateCounts();
+    });
+  }, { threshold: 0.4 });
+
+  observer.observe(document.querySelector(".ewaste-svg"));
+})();
+</script>
